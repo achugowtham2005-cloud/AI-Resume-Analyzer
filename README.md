@@ -56,7 +56,7 @@ AI-Resume-Analyzer/
 
 1. Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/AI-Resume-Analyzer.git
+git clone https://github.com/achugowtham2005-cloud/AI-Resume-Analyzer.git
 cd AI-Resume-Analyzer
 
 2. Create a virtual environment
