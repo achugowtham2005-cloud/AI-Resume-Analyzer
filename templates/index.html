@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Analyzer</h1>
+
+<div class="card">
+
+<input
+type="file"
+id="resumeFile">
+
+<button onclick="uploadResume()">
+Analyze Resume
+</button>
+
+</div>
+
+<div id="analysis"></div>
+
+<div class="chat-container">
+
+<div id="chatbox"></div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="message">
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
